@@ -227,6 +227,9 @@ public class MvpScoring
 
 public class MusicSettingTexts
 {
+    [Description("Whether the setting is enabled.")]
+    public bool IsEnabled { get; set; } = true;
+    
     [Description("Group header above the setting.")]
     public string Header { get; set; } = "MvpMusic";
 
