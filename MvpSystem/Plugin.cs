@@ -21,7 +21,7 @@ public class MvpSystem : Plugin<Config>
 
     public override string Author => "MedveMarci";
 
-    public override Version Version { get; } = new(2, 0, 0, 1);
+    public override Version Version { get; } = new(1, 4, 0, 1);
 
     public override Version RequiredApiVersion => new(LabApiProperties.CompiledVersion);
 
